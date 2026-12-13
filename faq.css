@@ -1,5 +1,5 @@
 .faq-masthead{background:#ecebe3}
-.faq-list{max-width:1000px;margin:0 auto;padding-top:50px;padding-bottom:30px}
+.faq-list{width:100%;max-width:none;margin:0;padding-top:50px;padding-bottom:30px}
 .faq-item{border-bottom:1px solid var(--line)}
 .faq-item:first-child{border-top:1px solid var(--line)}
 .faq-item summary{position:relative;cursor:pointer;list-style:none;padding:25px 42px 25px 0;font:400 clamp(20px,2.4vw,27px)/1.35 var(--serif)}
@@ -7,11 +7,10 @@
 .faq-item summary::after{content:"+";position:absolute;right:5px;top:50%;transform:translateY(-50%);font:400 25px var(--sans);color:var(--accent)}
 .faq-item[open] summary::after{content:"−"}
 .faq-item summary:focus-visible{outline:2px solid var(--olive);outline-offset:4px}
-.faq-answer{max-width:700px;padding:0 40px 23px 0;color:#62655e;font-size:14px;line-height:1.8}
+.faq-answer{max-width:none;padding:0 40px 23px 0;color:#62655e;font-size:14px;line-height:1.8}
 .faq-answer p{margin:0}
-.faq-note{text-align:center;background:#e8e7de;padding:65px 24px 70px}
-.faq-note .closing-star{display:block;color:var(--accent);font-size:24px;margin:0 0 16px}
+.faq-note{border-top:1px solid var(--line);padding-top:32px;padding-bottom:45px}
 .faq-note>p:first-of-type{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--olive)}
-.faq-note h2{max-width:680px;margin:18px auto;font:400 clamp(34px,4.5vw,53px)/1.2 var(--serif)}
-.faq-note>p:last-child{max-width:550px;margin:0 auto;color:#62655e;font-size:13px;line-height:1.8}
-@media(max-width:760px){.faq-list{padding-top:30px;padding-bottom:20px}.faq-item summary{padding-top:20px;padding-bottom:20px}.faq-answer{font-size:12px;padding-right:25px}.faq-note{padding:52px 24px 56px}}
+.faq-note h2{margin:14px 0;font:400 clamp(20px,2.4vw,27px)/1.35 var(--serif)}
+.faq-note>p:last-child{margin:0;color:#62655e;font-size:14px;line-height:1.8}
+@media(max-width:760px){.faq-list{padding-top:30px;padding-bottom:20px}.faq-item summary{padding-top:20px;padding-bottom:20px}.faq-answer{font-size:12px;padding-right:25px}.faq-note{padding-top:25px;padding-bottom:30px}.faq-note>p:last-child{font-size:12px}}
