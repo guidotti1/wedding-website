@@ -7,7 +7,8 @@ mastheadSubtitleStyle.textContent = `
   .schedule-masthead > p:not(.eyebrow),
   .gallery-masthead > p:not(.eyebrow),
   .travel-masthead > p:not(.eyebrow),
-  .favorite-masthead > p:not(.eyebrow) {
+  .favorite-masthead > p:not(.eyebrow),
+  .faq-masthead > p:not(.eyebrow) {
     font-size: clamp(16px, 1.5vw, 20px) !important;
     line-height: 1.5 !important;
     text-transform: none !important;
@@ -168,9 +169,9 @@ if (document.querySelector('.favorite-masthead h1')) {
   if (document.fonts?.ready) document.fonts.ready.then(fitFavoriteHeading);
 }
 
-// Apply one final, shared masthead treatment to schedule, gallery, travel, and favorites.
+// Apply one final, shared masthead treatment to secondary pages.
 const consistentMastheads = [...document.querySelectorAll(
-  '.schedule-masthead, .gallery-masthead, .travel-masthead, .favorite-masthead'
+  '.schedule-masthead, .gallery-masthead, .travel-masthead, .favorite-masthead, .faq-masthead'
 )];
 const alignMastheads = () => {
   consistentMastheads.forEach((section) => {
