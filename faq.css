@@ -2,15 +2,11 @@
 .faq-list{width:100%;max-width:none;margin:0;padding-top:50px;padding-bottom:30px}
 .faq-item{border-bottom:1px solid var(--line)}
 .faq-item:first-child{border-top:1px solid var(--line)}
-.faq-item summary{position:relative;cursor:pointer;list-style:none;padding:25px 42px 25px 0;font:400 clamp(20px,2.4vw,27px)/1.35 var(--serif)}
-.faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary::after{content:"+";position:absolute;right:5px;top:50%;transform:translateY(-50%);font:400 25px var(--sans);color:var(--accent)}
-.faq-item[open] summary::after{content:"−"}
-.faq-item summary:focus-visible{outline:2px solid var(--olive);outline-offset:4px}
+.faq-question{margin:0;padding:25px 0 12px;font:400 clamp(20px,2.4vw,27px)/1.35 var(--serif)}
 .faq-answer{max-width:none;padding:0 40px 23px 0;color:#62655e;font-size:14px;line-height:1.8}
 .faq-answer p{margin:0}
 .faq-note{border-top:1px solid var(--line);padding-top:32px;padding-bottom:45px}
 .faq-note>p:first-of-type{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--olive)}
 .faq-note h2{margin:14px 0;font:400 clamp(20px,2.4vw,27px)/1.35 var(--serif)}
 .faq-note>p:last-child{margin:0;color:#62655e;font-size:14px;line-height:1.8}
-@media(max-width:760px){.faq-list{padding-top:30px;padding-bottom:20px}.faq-item summary{padding-top:20px;padding-bottom:20px}.faq-answer{font-size:12px;padding-right:25px}.faq-note{padding-top:25px;padding-bottom:30px}.faq-note>p:last-child{font-size:12px}}
+@media(max-width:760px){.faq-list{padding-top:30px;padding-bottom:20px}.faq-question{padding-top:20px;padding-bottom:10px}.faq-answer{font-size:12px;padding-right:25px}.faq-note{padding-top:25px;padding-bottom:30px}.faq-note>p:last-child{font-size:12px}}
